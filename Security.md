@@ -8,11 +8,11 @@
 | Rate limiting | 30 requests/minute per IP |
 | CORS | Dynamic whitelist built from `*_SERVER_DC_PORT` / `*_SERVER_DC_DNS` and `*_SERVER_K8S_PORT` / `*_SERVER_K8S_DNS` variables (Astrology, Booking, Payment, Frontend services) over HTTP + HTTPS on `localhost`, `192.168.122.10-12` and each service DNS, plus Cloudflare Pages domains (`astrolumina.pages.dev`, `develop.astrolumina.pages.dev`, `astrolumina.com`, `astrolumina.ro`). Override with `CORS_ORIGINS`. |
 | Request size | Max 1MB body — `413` when exceeded |
-| PII scrubbing | Sentry automatically redacts **Stripe keys** from error reports |
+| PII scrubbing | Sentry automatically redacts **Revolut Pay keys** from error reports |
 | Input validation | Zod schemas on all endpoint inputs |
 | Environment validation | Zod-validated `env.ts` — the app refuses to start with missing required variables |
 
-Errors include the stack trace only in non-production modes (`development`, `staging`). The Stripe secret key (`STRIPE_SK`) never reaches the frontend — the [Frontend](https://github.com/AstroLumina-Rise-n-Shine/AstroLumina-Frontend/wiki) only receives the publishable key and the per-session `clientSecret`.
+Errors include the stack trace only in non-production modes (`development`, `staging`). The Revolut Pay secret key (`REVOLUT_PAY_SECRET_KEY`) never reaches the frontend — the [Frontend](https://github.com/AstroLumina-Rise-n-Shine/AstroLumina-Frontend/wiki) only receives the public key (`REVOLUT_PAY_PUBLIC_KEY`), API version (`REVOLUT_PAY_API_VERSION`), and the per-order `token`.
 
 ## CI security scan
 

@@ -1,6 +1,6 @@
 # AstroLumina Payment API Wiki
 
-Stripe Embedded Checkout backend for the AstroLumina astrological services platform. A **stateless** microservice — no database, no persistent state, a pure Stripe proxy — it is one of the three AstroLumina backends, next to the [Astrology API](https://github.com/AstroLumina-Rise-n-Shine/AstroLumina-AstrologyAPI/wiki) and the [Booking API](https://github.com/AstroLumina-Rise-n-Shine/AstroLumina-BookingAPI/wiki), served to the [Frontend](https://github.com/AstroLumina-Rise-n-Shine/AstroLumina-Frontend/wiki) and deployed as a single container from `ghcr.io/astrolumina-rise-n-shine/astrolumina-paymentapi`.
+Revolut Pay Merchant API backend for the AstroLumina astrological services platform. A **stateless** microservice — no database, no persistent state, a pure Revolut Pay proxy — it is one of the three AstroLumina backends, next to the [Astrology API](https://github.com/AstroLumina-Rise-n-Shine/AstroLumina-AstrologyAPI/wiki) and the [Booking API](https://github.com/AstroLumina-Rise-n-Shine/AstroLumina-BookingAPI/wiki), served to the [Frontend](https://github.com/AstroLumina-Rise-n-Shine/AstroLumina-Frontend/wiki) and deployed as a single container from `ghcr.io/astrolumina-rise-n-shine/astrolumina-paymentapi`.
 
 ## Pages
 
